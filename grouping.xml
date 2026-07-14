@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Master Suite">
+	<groups>
+		<run>
+			<!-- <include name="Sanity" /> -->
+			<!-- <include name="Regression" /> -->
+			<include name="Master" />
+		</run>
+	</groups>
+	<listeners>
+		<listener class-name="Utilities.extentReportManger" />
+	</listeners>
+	<test thread-count="5" name="Test">
+		<parameter name="OS" value="Windows" />
+		<parameter name="browser" value="chrome" />
+		<classes>
+
+			<class name="TestCase.accountRegisterTestCase" />
+
+			<class name="TestCase.LoginTest0" />
+			<!-- <class name="TestCase.LoginDataDrivernTestCase" /> -->
+		</classes>
+	</test> <!-- Test -->
+</suite> <!-- Suite -->
